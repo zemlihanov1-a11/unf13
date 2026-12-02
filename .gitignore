@@ -1,0 +1,14 @@
+# Служебные файлы 1С
+ConfigDumpInfo.xml
+.index/
+*.cf
+*.cfe
+*.dt
+
+# Бинарные шаблоны (если не нужны для изучения кода)
+CommonTemplates/**/Template.bin
+CommonTemplates/**/Module.bin
+
+# Системные файлы
+.DS_Store
+Thumbs.db
